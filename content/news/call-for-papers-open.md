@@ -2,13 +2,11 @@
 title: "Call for Papers Now Open"
 meta_title: "Call for Papers Now Open - Vocab@Hiroshima 2027"
 description: "Submissions for Vocab@Hiroshima 2027 are now open. Abstracts are due by February 15, 2027."
-date: 2026-11-30T09:00:00+09:00
+date: 2026-11-29T10:30:00+09:00
 image: "images/crane.png"
 categories: ["news", "call for papers"]
 tags: ["call for papers", "submissions"]
-# DRAFT: check the wording, then set draft: false and push when the CfP page is live.
-# The date is 30 November; Hugo skips future-dated posts, so build on or after that date.
-draft: true
+draft: false
 ---
 
 The call for papers for **Vocab@Hiroshima 2027** is now open.
